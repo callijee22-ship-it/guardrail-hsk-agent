@@ -1,0 +1,11 @@
+# Source and asset provenance
+
+- The Guardrail application, local model, synthetic scenario generator, policy engine, Solidity prototype, tests, documentation, captions and scripts were authored in this workspace on 2026-12-03 with Codex assistance. This is an AI-assisted prototype, not a claim of independent human authorship or guaranteed uniqueness.
+- The model uses deterministically generated synthetic feature/label samples, not a downloaded proprietary market dataset. Labels encode a trend heuristic, so the model is not evidence of validated market prediction.
+- Existing previous-competition images were archived outside this project and were not used as submission assets.
+- Screenshots were captured from the actual local app. They contain no user's phone settings screenshot, private messages, wallet secrets or real fund balances.
+- The current submission video is silent and uses authored Korean captions and app captures. A previous locally synthesized narration was removed from the current cut because its redistribution rights were not verified. Older public Git history may retain the previous file; no retroactive removal or license revocation is claimed.
+- No music, stock photography or other people's likenesses were included. System font files are not distributed. The app's inline icon paths and letter logo were authored as code.
+- Bundled open-source runtime components retain their license and copyright notices in `THIRD_PARTY_NOTICES.txt` and `dist/THIRD_PARTY_NOTICES.txt`. Those notices are not replaced by any claim of exclusive ownership of the project.
+- Development dependencies are installed from their package registries and excluded from the source ZIP's dependency directories. Their package licenses remain applicable; the source does not redistribute node_modules.
+- No overall repository license file has been selected. The two original Solidity source files already carry SPDX MIT identifiers from the initial version; this is distinct from the bundled third-party licenses and from a license for every project asset. A public repository is not a guarantee of exclusive rights, and this review does not revoke permissions that may already have been granted by earlier versions or platform terms.

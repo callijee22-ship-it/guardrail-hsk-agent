@@ -1,60 +1,60 @@
 {
-  "format": "Narrated walkthrough using actual app screenshots; edited stills, not continuous screen recording",
-  "estimatedDurationSeconds": 161.68,
+  "format": "Silent Korean-captioned walkthrough using original app screenshots; no audio, not continuous recording",
+  "estimatedDurationSeconds": 132.0,
   "scenes": [
     {
       "scene": 1,
-      "startSeconds": 0,
-      "durationSeconds": 18.708,
+      "startSeconds": 0.0,
+      "durationSeconds": 14,
       "title": "Guardrail · 판단은 에이전트에게, 한도는 나에게",
       "sourceScreenshot": "01-dashboard.jpg"
     },
     {
       "scene": 2,
-      "startSeconds": 18.708,
-      "durationSeconds": 17.639,
+      "startSeconds": 14.0,
+      "durationSeconds": 14,
       "title": "정상 조건 · 모델 제안 후 별도의 위험 검사",
       "sourceScreenshot": "02-normal-fill.jpg"
     },
     {
       "scene": 3,
-      "startSeconds": 36.346,
-      "durationSeconds": 19.399,
+      "startSeconds": 28.0,
+      "durationSeconds": 16,
       "title": "위험 조건 · 모델이 매수해도 실행은 차단",
       "sourceScreenshot": "03-slippage-block.jpg"
     },
     {
       "scene": 4,
-      "startSeconds": 55.745,
-      "durationSeconds": 17.333,
+      "startSeconds": 44.0,
+      "durationSeconds": 14,
       "title": "시세 유효시간 · 오래된 입력을 실행에 쓰지 않기",
       "sourceScreenshot": "04-stale-block.jpg"
     },
     {
       "scene": 5,
-      "startSeconds": 73.078,
-      "durationSeconds": 17.059,
+      "startSeconds": 58.0,
+      "durationSeconds": 14,
       "title": "예산 검사 · 맡긴 범위 밖의 주문 거절",
       "sourceScreenshot": "05-budget-block.jpg"
     },
     {
       "scene": 6,
-      "startSeconds": 90.137,
-      "durationSeconds": 18.55,
+      "startSeconds": 72.0,
+      "durationSeconds": 14,
       "title": "실행 기록 · 행동과 거절의 근거를 남기기",
       "sourceScreenshot": "06-journal.jpg"
     },
     {
       "scene": 7,
-      "startSeconds": 108.687,
-      "durationSeconds": 21.818,
+      "startSeconds": 86.0,
+      "durationSeconds": 20,
       "title": "실제 HSK Chain · 응답 성공과 데이터 유효성은 별개",
       "sourceScreenshot": "07-real-oracle.jpg"
     },
     {
       "scene": 8,
-      "startSeconds": 130.504,
-      "durationSeconds": 31.176,
+      "startSeconds": 106.0,
+      "durationSeconds": 26,
       "title": "검증 범위와 다음 단계",
       "sourceScreenshot": "08-project.jpg"
     }

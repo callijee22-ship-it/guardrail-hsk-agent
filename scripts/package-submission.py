@@ -5,7 +5,7 @@ root=Path(__file__).resolve().parents[1]
 destination=root.parent/'deliverables'
 destination.mkdir(exist_ok=True)
 folders=['src','contracts','tests','scripts','dist','evidence','submission']
-singles=['README.md','package.json','package-lock.json','.gitignore','START_DEMO.cmd','media/Guardrail-demo-ko.mp4','media/scenes.json','media/video-manifest.json']
+singles=['THIRD_PARTY_NOTICES.txt','SOURCE_PROVENANCE.md','README.md','package.json','package-lock.json','.gitignore','START_DEMO.cmd','media/Guardrail-demo-ko.mp4','media/scenes.json','media/video-manifest.json']
 files=[root/f for f in singles if (root/f).is_file()]
 for folder in folders:
     files.extend(p for p in (root/folder).rglob('*') if p.is_file() and '__pycache__' not in p.parts)

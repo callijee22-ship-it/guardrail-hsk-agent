@@ -4,7 +4,7 @@
 
 HSK Chain Horizon Hackathon · Seoul / AI Agent Trading track / 2026-12-03
 
-[Korean narrated demo video](media/Guardrail-demo-ko.mp4) · [Project description (한국어 / English)](submission/PROJECT.md) · [Demo script](submission/DEMO_SCRIPT.md)
+[Korean-captioned demo video (silent)](media/Guardrail-demo-ko.mp4) · [Project description (한국어 / English)](submission/PROJECT.md) · [Demo script](submission/DEMO_SCRIPT.md)
 
 ## Run locally
 
@@ -81,15 +81,17 @@ The router uses a V2-compatible interface. It has been tested against local mock
 | `scripts/read-chain.mjs` | Read-only evidence capture |
 | `submission/` | Bilingual project description, demo script and Q&A |
 | `evidence/` | Recorded verification results and screenshots |
-| `media/` | Generated demo video and narration, when present |
+| `media/` | Current silent captioned demo video and authored caption text |
 
 ## Submission and deployment status
 
 The hackathon registration and submission deadline is **2026-12-03 13:00 KST**. The official rules request a demo video and Git link. Selected demo teams must deploy their smart contracts on HSK Chain mainnet; prize claiming also requires mainnet deployment. This repository must not be described as satisfying the deployment condition until deployment evidence exists.
 
+The [official Q&A](https://dorahacks.io/hackathon/hskchainseoul/q&a) clarifies that initial core-function MVPs are acceptable (Q6/Q13), mainnet deployment is not required for initial submission (Q18), no minimum trading activity is set (Q27), functionality rather than profitability is evaluated (Q28), and Git repository, video and basic project information suffice for online submission (Q31). Our unfinished live routing is disclosed; the Q&A does not guarantee that this project will be accepted. See [requirements and review](submission/REQUIREMENTS_AND_REVIEW.md), [final project description](submission/FINAL_BUILD_DESCRIPTION.md), [roadmap](submission/ROADMAP.md) and [provenance](SOURCE_PROVENANCE.md).
+
 Website publication, a public GitHub repository, video hosting, DoraHacks registration and final submission each require their own confirmed status. A local build or private demo URL alone does not establish a completed submission.
 
-The project is uploaded to the user's new **public** repository: [callijee22-ship-it/guardrail-hsk-agent](https://github.com/callijee22-ship-it/guardrail-hsk-agent). Public visibility was explicitly approved by the user for hackathon review and applied on 2026-12-03. The local `main` branch tracks `origin/main`. No existing GitHub repository was changed. A blank private Sites project was registered during preparation, but source upload and website deployment were stopped. The demo video is an edited walkthrough using eight actual app screenshots with Korean narration and captions, not continuous screen recording. Its measured duration and decode checks are stored in `evidence/video-check.json`.
+The project is uploaded to the user's new **public** repository: [callijee22-ship-it/guardrail-hsk-agent](https://github.com/callijee22-ship-it/guardrail-hsk-agent). Public visibility was explicitly approved by the user for hackathon review and applied on 2026-12-03. The local `main` branch tracks `origin/main`. No existing GitHub repository was changed. A blank private Sites project was registered during preparation, but source upload and website deployment were stopped. The demo video is an edited walkthrough using eight actual app screenshots with Korean captions and no audio, not continuous screen recording. Its measured duration and decode checks are stored in `evidence/video-check.json`.
 
 ## Primary sources
 

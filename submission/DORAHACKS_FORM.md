@@ -54,7 +54,7 @@ https://github.com/callijee22-ship-it/guardrail-hsk-agent
 
 https://github.com/callijee22-ship-it/guardrail-hsk-agent/blob/main/media/Guardrail-demo-ko.mp4
 
-2 minutes 41.76 seconds, Korean narration and captions, edited actual-app screenshots. This is not continuous screen recording. GitHub download access must be verified; if the form requires a particular video host, use an allowed host after inspecting the actual requirement.
+2 minutes 12 seconds, Korean captions and no audio, edited actual-app screenshots. This is not continuous screen recording. GitHub download access must be verified; if the form requires a particular video host, use an allowed host after inspecting the actual requirement.
 
 ## Website
 
