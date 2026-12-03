@@ -1,0 +1,342 @@
+[
+  {
+    "time": "2026-12-03T01:49:10.194Z",
+    "type": "order-blocked",
+    "id": "paper-a30ed83b-c7bb-4a03-9fd9-ff29da4b7a78",
+    "mode": "paper",
+    "source": "fixture",
+    "amountCents": 10100,
+    "confidence": 0.8194705224647996,
+    "checks": [
+      {
+        "id": "active",
+        "ok": true,
+        "message": "에이전트 실행 허용"
+      },
+      {
+        "id": "side",
+        "ok": true,
+        "message": "지원 주문: 현물 매수"
+      },
+      {
+        "id": "chain",
+        "ok": true,
+        "message": "HSK Chain · 177"
+      },
+      {
+        "id": "pair",
+        "ok": true,
+        "message": "허용된 자산 쌍"
+      },
+      {
+        "id": "amount",
+        "ok": false,
+        "message": "주문당 한도"
+      },
+      {
+        "id": "budget",
+        "ok": false,
+        "message": "누적 예산과 예약 금액"
+      },
+      {
+        "id": "slippage",
+        "ok": true,
+        "message": "최대 슬리피지"
+      },
+      {
+        "id": "freshness",
+        "ok": true,
+        "message": "시세 유효시간"
+      },
+      {
+        "id": "drawdown",
+        "ok": true,
+        "message": "낙폭 중단 기준"
+      },
+      {
+        "id": "confidence",
+        "ok": true,
+        "message": "모델 신뢰도 하한"
+      },
+      {
+        "id": "cooldown",
+        "ok": false,
+        "message": "주문 간 대기시간"
+      },
+      {
+        "id": "price",
+        "ok": true,
+        "message": "유효한 양수 가격"
+      }
+    ],
+    "reasons": [
+      "주문당 한도",
+      "누적 예산과 예약 금액",
+      "주문 간 대기시간"
+    ],
+    "units": 0,
+    "quote": {
+      "chainId": 177,
+      "pair": "HSK/USDC",
+      "price": 0.5140130560124763,
+      "slippageBps": 35,
+      "timestamp": 1796262550193,
+      "source": "fixture"
+    }
+  },
+  {
+    "time": "2026-12-03T01:49:02.375Z",
+    "type": "order-blocked",
+    "id": "paper-5a6c993e-f605-40be-9e85-3476c00e1a9d",
+    "mode": "paper",
+    "source": "fixture",
+    "amountCents": 2000,
+    "confidence": 0.819494096253583,
+    "checks": [
+      {
+        "id": "active",
+        "ok": true,
+        "message": "에이전트 실행 허용"
+      },
+      {
+        "id": "side",
+        "ok": true,
+        "message": "지원 주문: 현물 매수"
+      },
+      {
+        "id": "chain",
+        "ok": true,
+        "message": "HSK Chain · 177"
+      },
+      {
+        "id": "pair",
+        "ok": true,
+        "message": "허용된 자산 쌍"
+      },
+      {
+        "id": "amount",
+        "ok": true,
+        "message": "주문당 한도"
+      },
+      {
+        "id": "budget",
+        "ok": true,
+        "message": "누적 예산과 예약 금액"
+      },
+      {
+        "id": "slippage",
+        "ok": true,
+        "message": "최대 슬리피지"
+      },
+      {
+        "id": "freshness",
+        "ok": false,
+        "message": "시세 유효시간"
+      },
+      {
+        "id": "drawdown",
+        "ok": true,
+        "message": "낙폭 중단 기준"
+      },
+      {
+        "id": "confidence",
+        "ok": true,
+        "message": "모델 신뢰도 하한"
+      },
+      {
+        "id": "cooldown",
+        "ok": false,
+        "message": "주문 간 대기시간"
+      },
+      {
+        "id": "price",
+        "ok": true,
+        "message": "유효한 양수 가격"
+      }
+    ],
+    "reasons": [
+      "시세 유효시간",
+      "주문 간 대기시간"
+    ],
+    "units": 0,
+    "quote": {
+      "chainId": 177,
+      "pair": "HSK/USDC",
+      "price": 0.5140107992906001,
+      "slippageBps": 35,
+      "timestamp": 1796262452375,
+      "source": "fixture"
+    }
+  },
+  {
+    "time": "2026-12-03T01:48:52.674Z",
+    "type": "order-blocked",
+    "id": "paper-4e99852b-240d-440b-8e99-520f50994a58",
+    "mode": "paper",
+    "source": "fixture",
+    "amountCents": 2000,
+    "confidence": 0.8195863986078082,
+    "checks": [
+      {
+        "id": "active",
+        "ok": true,
+        "message": "에이전트 실행 허용"
+      },
+      {
+        "id": "side",
+        "ok": true,
+        "message": "지원 주문: 현물 매수"
+      },
+      {
+        "id": "chain",
+        "ok": true,
+        "message": "HSK Chain · 177"
+      },
+      {
+        "id": "pair",
+        "ok": true,
+        "message": "허용된 자산 쌍"
+      },
+      {
+        "id": "amount",
+        "ok": true,
+        "message": "주문당 한도"
+      },
+      {
+        "id": "budget",
+        "ok": true,
+        "message": "누적 예산과 예약 금액"
+      },
+      {
+        "id": "slippage",
+        "ok": false,
+        "message": "최대 슬리피지"
+      },
+      {
+        "id": "freshness",
+        "ok": true,
+        "message": "시세 유효시간"
+      },
+      {
+        "id": "drawdown",
+        "ok": true,
+        "message": "낙폭 중단 기준"
+      },
+      {
+        "id": "confidence",
+        "ok": true,
+        "message": "모델 신뢰도 하한"
+      },
+      {
+        "id": "cooldown",
+        "ok": false,
+        "message": "주문 간 대기시간"
+      },
+      {
+        "id": "price",
+        "ok": true,
+        "message": "유효한 양수 가격"
+      }
+    ],
+    "reasons": [
+      "최대 슬리피지",
+      "주문 간 대기시간"
+    ],
+    "units": 0,
+    "quote": {
+      "chainId": 177,
+      "pair": "HSK/USDC",
+      "price": 0.5140112077813442,
+      "slippageBps": 280,
+      "timestamp": 1796262532674,
+      "source": "fixture"
+    }
+  },
+  {
+    "time": "2026-12-03T01:48:29.655Z",
+    "type": "order-filled",
+    "id": "paper-bb7c8bdb-d111-4fff-946f-631dcec588a7",
+    "mode": "paper",
+    "source": "fixture",
+    "amountCents": 2000,
+    "confidence": 0.8197392772340728,
+    "checks": [
+      {
+        "id": "active",
+        "ok": true,
+        "message": "에이전트 실행 허용"
+      },
+      {
+        "id": "side",
+        "ok": true,
+        "message": "지원 주문: 현물 매수"
+      },
+      {
+        "id": "chain",
+        "ok": true,
+        "message": "HSK Chain · 177"
+      },
+      {
+        "id": "pair",
+        "ok": true,
+        "message": "허용된 자산 쌍"
+      },
+      {
+        "id": "amount",
+        "ok": true,
+        "message": "주문당 한도"
+      },
+      {
+        "id": "budget",
+        "ok": true,
+        "message": "누적 예산과 예약 금액"
+      },
+      {
+        "id": "slippage",
+        "ok": true,
+        "message": "최대 슬리피지"
+      },
+      {
+        "id": "freshness",
+        "ok": true,
+        "message": "시세 유효시간"
+      },
+      {
+        "id": "drawdown",
+        "ok": true,
+        "message": "낙폭 중단 기준"
+      },
+      {
+        "id": "confidence",
+        "ok": true,
+        "message": "모델 신뢰도 하한"
+      },
+      {
+        "id": "cooldown",
+        "ok": true,
+        "message": "주문 간 대기시간"
+      },
+      {
+        "id": "price",
+        "ok": true,
+        "message": "유효한 양수 가격"
+      }
+    ],
+    "reasons": [],
+    "units": 38.90942750074397,
+    "quote": {
+      "chainId": 177,
+      "pair": "HSK/USDC",
+      "price": 0.5140142449954471,
+      "slippageBps": 35,
+      "timestamp": 1796262509655,
+      "source": "fixture"
+    }
+  },
+  {
+    "time": "2026-12-03T01:48:10.983Z",
+    "type": "session-started",
+    "mode": "paper",
+    "modelTraining": "synthetic"
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "runAt": "2026-12-03T01:46:54.941Z",
+  "environment": "local Ganache EVM",
+  "chainId": 177,
+  "notMainnet": true,
+  "results": [
+    {
+      "name": "valid owner-signed trade fills and clears router allowance",
+      "passed": true
+    },
+    {
+      "name": "replayed nonce is rejected",
+      "passed": true
+    },
+    {
+      "name": "non-executor is rejected",
+      "passed": true
+    },
+    {
+      "name": "unsigned attacker quote is rejected",
+      "passed": true
+    },
+    {
+      "name": "expired quote is rejected",
+      "passed": true
+    },
+    {
+      "name": "quote more than sixty seconds ahead is rejected",
+      "passed": true
+    },
+    {
+      "name": "per-trade token cap is enforced",
+      "passed": true
+    },
+    {
+      "name": "unsafe minimum output is rejected",
+      "passed": true
+    },
+    {
+      "name": "slippage bound rounds up so small-unit trades cannot exceed the cap",
+      "passed": true
+    },
+    {
+      "name": "actual balance increase is checked even if router ignores minimum",
+      "passed": true
+    },
+    {
+      "name": "owner pause blocks an otherwise valid quote",
+      "passed": true
+    },
+    {
+      "name": "non-owner cannot pause or withdraw",
+      "passed": true
+    },
+    {
+      "name": "daily cap includes earlier successful trades",
+      "passed": true
+    },
+    {
+      "name": "EIP712 signature cannot be reused on another vault",
+      "passed": true
+    },
+    {
+      "name": "owner can recover unspent tokens",
+      "passed": true
+    }
+  ]
+}

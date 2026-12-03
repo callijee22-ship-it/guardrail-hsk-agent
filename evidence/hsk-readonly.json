@@ -1,0 +1,23 @@
+{
+  "observedAt": "2026-12-03T01:43:37.784Z",
+  "source": "https://mainnet.hsk.xyz",
+  "readOnly": true,
+  "chainId": 177,
+  "blockNumber": 30957541,
+  "blockHash": "0xd87bfd5a15a46e13faad72da816ecb4548510404e283a00b727eb0eb01371ac2",
+  "blockTimestamp": "2026-12-03T01:43:37.000Z",
+  "oracle": {
+    "address": "0x86CE42c1b714149Dc3A7b17169EF67b5F78A224b",
+    "source": "https://docs.hskchain.net/docs/Build-on-HashKey-Chain/Tools/Oracle",
+    "roundId": "18446744073709573234",
+    "decimals": 8,
+    "answerRaw": "8053400",
+    "priceUSD": "0.080534",
+    "updatedAt": "2026-12-02T03:31:25.000Z",
+    "ageSeconds": 79932,
+    "freshWithin30Seconds": false,
+    "decision": "reject-stale-or-future"
+  },
+  "mainnetDeployment": false,
+  "realTrade": false
+}

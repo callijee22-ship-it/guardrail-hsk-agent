@@ -1,0 +1,52 @@
+{
+  "durationSeconds": 161.76,
+  "width": 1920,
+  "height": 1080,
+  "fullDecodePassed": true,
+  "hasVideo": true,
+  "hasAudio": true,
+  "bytes": 3229943,
+  "narrationChecks": [
+    {
+      "file": "narration-01.wav",
+      "duration": 17.40780045351474,
+      "rms": 3054.34
+    },
+    {
+      "file": "narration-02.wav",
+      "duration": 16.338548752834466,
+      "rms": 3007.52
+    },
+    {
+      "file": "narration-03.wav",
+      "duration": 18.098503401360546,
+      "rms": 2833.32
+    },
+    {
+      "file": "narration-04.wav",
+      "duration": 16.03297052154195,
+      "rms": 3030.65
+    },
+    {
+      "file": "narration-05.wav",
+      "duration": 15.75891156462585,
+      "rms": 3113.91
+    },
+    {
+      "file": "narration-06.wav",
+      "duration": 17.249931972789117,
+      "rms": 3014.0
+    },
+    {
+      "file": "narration-07.wav",
+      "duration": 20.517551020408163,
+      "rms": 3098.29
+    },
+    {
+      "file": "narration-08.wav",
+      "duration": 29.87609977324263,
+      "rms": 2929.02
+    }
+  ],
+  "type": "edited actual-app screenshots with local Korean TTS; not continuous recording"
+}

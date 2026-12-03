@@ -1,0 +1,20 @@
+{
+  "source": "https://mainnet.hsk.xyz",
+  "chainId": 177,
+  "blockNumber": 30957716,
+  "blockHash": "0xf37bf46f7e1b7df4216a1f10545b8879334ac90901fb966fca377acc5a406458",
+  "blockTimestamp": "2026-12-03T01:49:27.000Z",
+  "observedAt": "2026-12-03T01:49:28.198Z",
+  "readOnly": true,
+  "oracle": {
+    "address": "0x86CE42c1b714149Dc3A7b17169EF67b5F78A224b",
+    "source": "https://docs.hskchain.net/docs/Build-on-HashKey-Chain/Tools/Oracle",
+    "priceUSD": "0.080534",
+    "updatedAt": "2026-12-02T03:31:25.000Z",
+    "ageSeconds": 80283,
+    "roundId": "18446744073709573234",
+    "freshWithinPolicy": false,
+    "decision": "BLOCK_STALE_OR_INVALID",
+    "note": "실제 USD 피드 검사. 모의 HSK/USDC 체결 가격과 별개입니다."
+  }
+}

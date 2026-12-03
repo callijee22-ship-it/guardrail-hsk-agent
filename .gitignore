@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.sites-runtime/
+.openai/
+artifacts/
+.media-deps/
+media/*.wav
+media/*.mp4
+!media/Guardrail-demo-ko.mp4
+media/frames/
+media/concat.txt

@@ -1,0 +1,13 @@
+import {build} from 'esbuild';
+import {mkdir,copyFile,writeFile,readFile} from 'node:fs/promises';
+import solc from 'solc';
+await mkdir('dist',{recursive:true});await mkdir('artifacts',{recursive:true});
+const sources={};for(const file of ['GuardrailVault.sol','TestMocks.sol'])sources[file]={content:await readFile('contracts/'+file,'utf8')};
+const output=JSON.parse(solc.compile(JSON.stringify({language:'Solidity',sources,settings:{optimizer:{enabled:true,runs:200},evmVersion:'shanghai',outputSelection:{'*':{'*':['abi','evm.bytecode.object']}}}})));
+for(const error of output.errors||[])if(error.severity==='error')throw new Error(error.formattedMessage);
+await writeFile('artifacts/contracts.json',JSON.stringify(output.contracts,null,2));
+const vault=output.contracts['GuardrailVault.sol'].GuardrailVault;
+await writeFile('dist/vault.json',JSON.stringify({abi:vault.abi,bytecode:'0x'+vault.evm.bytecode.object}));
+await build({entryPoints:['src/app.mjs'],bundle:true,format:'esm',outfile:'dist/app.js',minify:true,target:'es2022'});
+await Promise.all(['index.html','styles.css'].map(file=>copyFile('src/'+file,'dist/'+file)));
+console.log('Built browser app and Solidity contracts');

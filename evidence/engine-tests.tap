@@ -1,0 +1,160 @@
+TAP version 13
+# Subtest: valid bounded order passes all checks
+ok 1 - valid bounded order passes all checks
+  ---
+  duration_ms: 0.9418
+  type: 'test'
+  ...
+# Subtest: reject wrong chain
+ok 2 - reject wrong chain
+  ---
+  duration_ms: 0.1446
+  type: 'test'
+  ...
+# Subtest: reject wrong pair
+ok 3 - reject wrong pair
+  ---
+  duration_ms: 0.0847
+  type: 'test'
+  ...
+# Subtest: reject stale quote
+ok 4 - reject stale quote
+  ---
+  duration_ms: 0.0841
+  type: 'test'
+  ...
+# Subtest: reject future quote
+ok 5 - reject future quote
+  ---
+  duration_ms: 0.0879
+  type: 'test'
+  ...
+# Subtest: reject slippage
+ok 6 - reject slippage
+  ---
+  duration_ms: 0.0637
+  type: 'test'
+  ...
+# Subtest: reject negative slippage
+ok 7 - reject negative slippage
+  ---
+  duration_ms: 0.0556
+  type: 'test'
+  ...
+# Subtest: reject daily budget
+ok 8 - reject daily budget
+  ---
+  duration_ms: 0.0536
+  type: 'test'
+  ...
+# Subtest: reject reserved budget
+ok 9 - reject reserved budget
+  ---
+  duration_ms: 0.0685
+  type: 'test'
+  ...
+# Subtest: reject drawdown
+ok 10 - reject drawdown
+  ---
+  duration_ms: 0.8594
+  type: 'test'
+  ...
+# Subtest: reject paused
+ok 11 - reject paused
+  ---
+  duration_ms: 0.0947
+  type: 'test'
+  ...
+# Subtest: reject cooldown
+ok 12 - reject cooldown
+  ---
+  duration_ms: 0.0483
+  type: 'test'
+  ...
+# Subtest: reject bad amount
+ok 13 - reject bad amount
+  ---
+  duration_ms: 0.051
+  type: 'test'
+  ...
+# Subtest: reject negative amount
+ok 14 - reject negative amount
+  ---
+  duration_ms: 0.05
+  type: 'test'
+  ...
+# Subtest: reject oversize amount
+ok 15 - reject oversize amount
+  ---
+  duration_ms: 0.1084
+  type: 'test'
+  ...
+# Subtest: reject low confidence
+ok 16 - reject low confidence
+  ---
+  duration_ms: 0.0386
+  type: 'test'
+  ...
+# Subtest: reject nonfinite confidence
+ok 17 - reject nonfinite confidence
+  ---
+  duration_ms: 0.0245
+  type: 'test'
+  ...
+# Subtest: reject invalid price
+ok 18 - reject invalid price
+  ---
+  duration_ms: 0.0318
+  type: 'test'
+  ...
+# Subtest: reject unsupported side
+ok 19 - reject unsupported side
+  ---
+  duration_ms: 0.0211
+  type: 'test'
+  ...
+# Subtest: idempotency: executing the same order twice fills once
+ok 20 - idempotency: executing the same order twice fills once
+  ---
+  duration_ms: 0.3045
+  type: 'test'
+  ...
+# Subtest: pending reservations prevent concurrent overspend
+ok 21 - pending reservations prevent concurrent overspend
+  ---
+  duration_ms: 0.0931
+  type: 'test'
+  ...
+# Subtest: execution rechecks quote expiry and releases reservation
+ok 22 - execution rechecks quote expiry and releases reservation
+  ---
+  duration_ms: 0.0514
+  type: 'test'
+  ...
+# Subtest: pause after preparation blocks execution
+ok 23 - pause after preparation blocks execution
+  ---
+  duration_ms: 0.0401
+  type: 'test'
+  ...
+# Subtest: model is deterministic and distinguishes synthetic trends
+ok 24 - model is deterministic and distinguishes synthetic trends
+  ---
+  duration_ms: 18.319
+  type: 'test'
+  ...
+# Subtest: invalid policy fails closed
+ok 25 - invalid policy fails closed
+  ---
+  duration_ms: 0.1549
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 76.0281
