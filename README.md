@@ -89,7 +89,7 @@ The hackathon registration and submission deadline is **2026-12-03 13:00 KST**. 
 
 Website publication, a public GitHub repository, video hosting, DoraHacks registration and final submission each require their own confirmed status. A local build or private demo URL alone does not establish a completed submission.
 
-The project is uploaded to the user's new **private** repository: [callijee22-ship-it/guardrail-hsk-agent](https://github.com/callijee22-ship-it/guardrail-hsk-agent). The local `main` branch tracks `origin/main`. No existing GitHub repository was changed. Judges cannot access the private repository unless access is granted or the user changes its visibility. A blank private Sites project was registered during preparation, but source upload and website deployment were stopped. The demo video is an edited walkthrough using eight actual app screenshots with Korean narration and captions, not continuous screen recording. Its measured duration and decode checks are stored in `evidence/video-check.json`.
+The project is uploaded to the user's new **public** repository: [callijee22-ship-it/guardrail-hsk-agent](https://github.com/callijee22-ship-it/guardrail-hsk-agent). Public visibility was explicitly approved by the user for hackathon review and applied on 2026-12-03. The local `main` branch tracks `origin/main`. No existing GitHub repository was changed. A blank private Sites project was registered during preparation, but source upload and website deployment were stopped. The demo video is an edited walkthrough using eight actual app screenshots with Korean narration and captions, not continuous screen recording. Its measured duration and decode checks are stored in `evidence/video-check.json`.
 
 ## Primary sources
 

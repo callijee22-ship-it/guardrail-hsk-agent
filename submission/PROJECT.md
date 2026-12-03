@@ -44,7 +44,7 @@ Solidity 컨트랙트는 소유자 주문 서명, 고정 자산·라우터, 거�
 
 ## Materials to attach
 
-- Git repository URL: https://github.com/callijee22-ship-it/guardrail-hsk-agent — uploaded to the user's new private repository. Judge access has not been granted; verify visibility/access before submission.
+- Git repository URL: https://github.com/callijee22-ship-it/guardrail-hsk-agent — uploaded to the user's new public repository. Public visibility was explicitly approved for submission and applied on 2026-12-03.
 - Demo video URL: upload the generated video to a service the judges can open; verify access before entering.
 - Website URL: verify the audience. A private Sites URL is for owner review and is not automatically accessible to judges.
 - Deployment address: currently unavailable. Do not enter a local mock address as a mainnet deployment.
